@@ -1,0 +1,423 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="website to unleash Nethmi's creativity">
+    <title>Nethmi's Book</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    </head>
+
+<body>
+    <!--This site header has a image wrapping behind the content and other interactive elements such as search bar, logo and logo-->
+    <header class="site-header container-fluid py-3"
+        style="background-image: url('Books.webp'); background-size: cover; background-position: center;">
+        <div class="row mb-4">
+            <div class="col-12 d-flex justify-content-end align-items-center gap-2">
+                <div class="input-group" style="max-width: 400px">
+                    <input type="text" class="form-control" placeholder="Search for books..." aria-label="Search">
+                    <button class="btn btn-primary" type="button">Search</button>
+                </div>
+                <button class="btn btn-primary" type="button">Sign-In</button>
+            </div>
+        </div>
+        <div class="row align-items-center">
+            <div class="col-auto d-flex align-items-left">
+                <img alt="logo" src="logo.png" style="max-width: 200px" class="me-3">
+                <p class="mb-0 p-3 text-primary-emphasis bg-primary-subtle border border-primary-subtle rounded-3">
+                    <em>Creative Center for Nethmi's Imagination</em>
+                </p>
+            </div>
+        </div>
+    </header>
+
+    <hr class="separator">
+    <!--This is the Nav Bar and has links to other html files-->
+    <nav>
+        <div class="row">
+            <div class="col">
+                <a href="index.html" class="btn btn-outline-secondary" role="button">Home</a>
+            </div>
+            <div class="col">
+                <a href="About.html" class="btn btn-outline-secondary" role="button">About</a>
+            </div>
+            <div class="col">
+                <a href="Products.html" class="btn btn-outline-secondary" role="button">Products</a>
+            </div>
+            <div class="col">
+                <a href="Forms.html" class="btn btn-outline-primary" role="button">Forms</a>
+            </div>
+            <div class="col">
+                <a href="News.html" class="btn btn-outline-secondary" role="button">News</a>
+            </div>
+            <div class="col">
+                <a href="ContactUs.html" class="btn btn-outline-secondary" role="button">Contact</a>
+            </div>
+        </div>
+    </nav>
+    <br>
+    <hr class="sperator">
+    <!--This is where the main content will be-->
+    <main>
+        <div class="row">
+            <div class="col-md-3 d-grid gap-2 d-md-block">
+                <a class="btn btn-primary w-100 mb-2" role="button">Where to start</a>
+                <a class="btn btn-primary w-100" role="button">Buy These Products First</a>
+            </div>
+            <!--Progress Bar for completing an interactive experience-->
+            <div class="col-md-9 d-grid gap-2 d-md-block">
+                <h2>Progress Bar</h2>
+                <div class="progress">
+                    <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0"
+                        aria-valuemax="100" style="width:50%">
+                        <span class="visually-hidden">50% Complete</span>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <h1>Membership Registration Form</h1>
+                    <form id="registerform">
+                        <h6>Login details to be used</h6>
+                        <div class="row">
+                            <div class="col-sm-6">
+                                <label for="email"> Email:</label><br>
+                                <input type="email" id="email" class="form-control" aria-label="email"
+                                    aria-describedby="visible-addon">
+                                    <span id="emailError" class="text-danger"></span>
+                                <input type="text" class="form-control d-none" placeholder="Hidden input"
+                                    aria-label="Hidden input" aria-describedby="visible-addon"> 
+                            </div>
+                            <div class="col-sm-6">
+                                <label for="password"> Password:</label><br>
+                                <input type="password" id="password" class="form-control" aria-label="password"
+                                    aria-describedby="visible-addon">
+                                <span id="passwordError" class="text-danger"></span>    
+                                <input type="text" class="form-control d-none" placeholder="Hidden input"
+                                    aria-label="Hidden input" aria-describedby="visible-addon">
+                            </div> <br>
+                        </div>
+                        <h6 class="mt-2">Contact Details</h6>
+                        <div class="row">
+                            <div class="col-sm-6">
+                                <label for="fname"> FirstName:</label><br>
+                                <input type="text" id="fname" class="form-control" aria-label="fname"
+                                    aria-describedby="visible-addon">
+                                <span id="fnameError" class="text-danger"></span>
+                                <input type="text" class="form-control d-none" placeholder="Hidden input"
+                                    aria-label="Hidden input" aria-describedby="visible-addon">
+                            </div>
+                            <div class="col-sm-6">
+                                <label for="lname">Surname:</label><br>
+                                <input type="text" id="lname" class="form-control" aria-label="lname"
+                                    aria-describedby="visible-addon">
+                                <span id="lnameError" class="text-danger"></span>
+                                <input type="text" class="form-control d-none" placeholder="Hidden input"
+                                    aria-label="Hidden input" aria-describedby="visible-addon">
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-sm-6">
+                                <label for="mobile">Mobile:</label><br>
+                                <input type="text" id="mobile" class="form-control" placeholder="+61 xxxx xxx xxx"
+                                    aria-label="Mobile" aria-describedby="visible-addon">
+                                <span id="mobileError" class="text-danger"></span>
+                                <input type="text" class="form-control d-none" placeholder="Hidden input"
+                                    aria-label="Hidden input" aria-describedby="visible-addon">
+                            </div>
+                            <div class="col-sm-6">
+                                <label for="bdate">Birth Date:</label><br>
+                                <input type="text" id="bdate" class="form-control" placeholder="dd/mm/yyyy" aria-label="bdatee"
+                                    aria-describedby="visible-addon">
+                                <span id="bdateError" class="text-danger"></span>
+                                <input type="text" class="form-control d-none" placeholder="Hidden input"
+                                    aria-label="Hidden input" aria-describedby="visible-addon">
+                            </div>
+                        </div>
+                        <div>
+                            <label for="address">Address:</label><br>
+                            <input type="text" id="address" class="form-control" placeholder="1234 Main St" aria-label="address"
+                                aria-describedby="visible-addon"> <span id="addressError" class="text-danger"></span>
+                            <input type="text" class="form-control d-none" placeholder="Hidden input"
+                                aria-label="Hidden input" aria-describedby="visible-addon">
+                        </div>
+                        <div>
+                            <label for="address2">Address 2:</label><br>
+                            <input type="text" id="address2" class="form-control" placeholder="Apartment, studio, or floor"
+                                aria-label="address2" aria-describedby="visible-addon">
+                            <span id="address2Error" class="text-danger"></span>
+                            <input type="text" class="form-control d-none" placeholder="Hidden input"
+                                aria-label="Hidden input" aria-describedby="visible-addon">
+                        </div>
+                        <div class="row">
+                            <div class="col-sm-6">
+                                <label for="city">City:</label><br>
+                                <input type="text" id="city" class="form-control" aria-label="city"
+                                    aria-describedby="visible-addon">
+                                <span id="cityError" class="text-danger"></span>
+                                <input type="text" class="form-control d-none" placeholder="Hidden input"
+                                    aria-label="Hidden input" aria-describedby="visible-addon">
+                            </div>
+                            <!--Allows user to choose from different options of states-->
+                            <div class="col-sm-6">
+                                <label for="state">State:</label><br>
+                                <select class="form-select" id="state" aria-label="Default select example">
+                                    <option selected>Choose...</option>
+                                    <option value="1">Victoria</option>
+                                    <option value="2">New South Wales</option>
+                                    <option value="3">Tasmania</option>
+                                    <option value="4">Queesland</option>
+                                    <option value="5">South Australua</option>
+                                    <option value="6">Western Australia</option>
+                                    <option value="7">Australian Capital Territory</option>
+                                    <option value="8">Northern Territory</option>
+                                </select>
+                                <span id="stateError" class="text-danger"></span>
+                            </div>
+                            <div class="col">
+                                <label for="postcode">Postcode:</label><br>
+                                <input type="text" id="postcode" class="form-control" aria-label="postcode"
+                                    aria-describedby="visible-addon">
+                                <span id="postcodeError" class="text-danger"></span>
+                                <input type="text" class="form-control d-none" placeholder="Hidden input"
+                                    aria-label="Hidden input" aria-describedby="visible-addon">
+                            </div>
+                        </div> <br>
+                        <p>Leave us a messsage </p>
+                        <div class="form-floating">
+                            <textarea class="form-control" placeholder="Leave a comment here" id="floatingTextarea2"
+                                style="height: 100px"></textarea>
+                            <label for="floatingTextarea2">Comments</label>
+                            <span id="textError" class="text-danger"></span>
+                        </div><br>
+                        <div class="col-sm-6">
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" value="" id="checkDefault">
+                                <label class="form-check-label" for="checkDefault">
+                                    Remember Me
+                                </label>
+                            </div>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" value="" id="checkChecked" checked>
+                            <label class="form-check-label" for="checkChecked">
+                                Sign up for our Monthly Newsletter!
+                            </label>
+                        </div>
+                        <div class="row">
+                            <div class="col-sm-6">
+                                <button type="submit" class="btn btn-primary">Submit</button>
+                            </div>
+                            <div class="col-sm-6">
+                                <button type="reset" class="btn btn-primary">Reset</button>
+                            </div>
+                    </form>
+                    <div id="successMessage" class="text-success mt-3"></div>
+                        </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+    <hr class="separator">
+    <footer class="container mt-5 py-3 border-top">
+        <p>&copy; 2026 Nethmi Amarasiri</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"
+        integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y"
+        crossorigin="anonymous"></script>
+<script> 
+// Get references to form elements//
+        const sucessMessage = document.getElementById("successMessage");
+        const checkChecked = document.getElementById("checkChecked");   
+        const address = document.getElementById("address");
+        const address2 = document.getElementById("address2");
+        const city = document.getElementById("city");
+        const stateDropdown = document.getElementById("state");
+        const postcode = document.getElementById("postcode");
+        const form = document.getElementById("registerform");
+        const email = document.getElementById("email");
+        const mobile = document.getElementById("mobile");
+        const fname = document.getElementById("fname"); 
+        const lname = document.getElementById("lname");
+        const bdate = document.getElementById("bdate");
+        const password = document.getElementById("password");
+        const successMessage = document.getElementById("successMessage");
+        const text = document.getElementById("floatingTextarea2");
+        const addressError = document.getElementById("addressError");
+        const address2Error = document.getElementById("address2Error");
+        const cityError = document.getElementById("cityError");
+        const stateError = document.getElementById("stateError");
+        const postcodeError = document.getElementById("postcodeError"); 
+        const mobileError = document.getElementById("mobileError");
+        const emailError = document.getElementById("emailError");
+        const passwordError = document.getElementById("passwordError");
+        const textError = document.getElementById("textError");
+        const fnameError = document.getElementById("fnameError");
+        const lnameError = document.getElementById("lnameError");
+        const submitBtn = document.getElementById("submitBtn");
+        const bdateError = document.getElementById("bdateError");
+//State object to hold form values and error messages//
+        const state = {
+            fname: "",
+            lname: "",
+            email: "",
+            text: "",
+            address: "",
+            address2: "",
+            city: "",
+            state: "",
+            postcode: "",
+            mobile: "",
+            bdate: "",
+            password: "",
+            errors: {
+                fname: "",
+                lname: "",
+                email: "",
+                text: "",
+                mobile: "",
+                address: "",
+                address2: "",
+                city: "",
+                state: "",
+                postcode: "",
+                bdate: "",
+                password: ""
+            },
+            isFormValid: false
+        };
+//Validation function to check if the input values are valid and update the error messages accordingly//
+        function validate() {
+            state.errors.bdate =
+                state.bdate.trim() === "" ? "Birthdate is required." : "";
+            state.errors.password =
+                state.password.trim() === "" ? "Password is required." : "";
+            state.errors.fname =
+                state.fname.trim() === "" ? "First name is required." : "";
+            state.errors.lname =
+                state.lname.trim() === "" ? "Last name is required." : "";
+
+            state.errors.email =
+                state.email.includes("@") ? "" : "Email must contain @.";
+
+            state.errors.text=
+                state.text.trim() === "" ? "Text is required." : "";
+
+            state.errors.mobile =
+                state.mobile.trim() === "" ? "Mobile number is required." : "";
+            state.errors.address =
+                state.address.trim() === "" ? "Address is required." : "";
+            state.errors.address2 =
+                state.address2.trim() === "" ? "Address 2 is required." : "";
+            state.errors.city =
+                state.city.trim() === "" ? "City is required." : "";
+            state.errors.state =
+                state.state.trim() === "" ? "State is required." : "";
+            state.errors.postcode =
+                state.postcode.trim() === "" ? "Postcode is required." : "";
+            state.isFormValid =
+                state.errors.fname === "" && state.errors.lname === "" && state.errors.email === "" && state.errors.text === "" && state.errors.mobile === "" && state.errors.address === "" && state.errors.address2 === "" && state.errors.city === "" && state.errors.state === "" && state.errors.postcode === "" && state.errors.bdate === "" && state.errors.password === "";  
+        }
+
+        function render() {
+            fnameError.textContent = state.errors.fname;
+            lnameError.textContent = state.errors.lname;
+            emailError.textContent = state.errors.email;
+            textError.textContent = state.errors.text;
+            mobileError.textContent = state.errors.mobile;
+            addressError.textContent = state.errors.address;
+            address2Error.textContent = state.errors.address2;
+            cityError.textContent = state.errors.city;
+            stateError.textContent = state.errors.state;
+            postcodeError.textContent = state.errors.postcode;
+            bdateError.textContent = state.errors.bdate;    
+            passwordError.textContent = state.errors.password;
+            submitBtn.disabled = !state.isFormValid;
+        }
+        form.addEventListener("submit", (event) => {
+            event.preventDefault();
+            validate();
+            if (state.isFormValid) {
+                successMessage.textContent = "Form submitted successfully!";
+            } else {
+                successMessage.textContent = "";
+            }
+            render();
+        });
+        fname.addEventListener("input", (event) => {
+            state.fname = event.target.value;
+            validate();
+            render();
+        });
+
+        lname.addEventListener("input", (event) => {
+            state.lname = event.target.value;
+            validate();
+            render();
+        });
+        email.addEventListener("input", (event) => {
+            state.email = event.target.value;
+            validate();
+            render();
+        });
+        password.addEventListener("input", (event) => {
+            state.password = event.target.value;
+            validate();
+            render();
+        }); 
+        stateDropdown.addEventListener("change", (event) => {
+            state.state = event.target.value;
+            validate();
+            render();
+        });
+        postcode.addEventListener("input", (event) => {
+            state.postcode = event.target.value;
+            validate();
+            render();
+        }); 
+        address.addEventListener("input", (event) => {
+            state.address = event.target.value;
+            validate();
+            render();
+        });
+        address2.addEventListener("input", (event) => {
+            state.address2 = event.target.value;
+            validate();
+            render();
+        });
+        city.addEventListener("input", (event) => {
+            state.city = event.target.value;
+            validate();
+            render();
+        });
+        mobile.addEventListener("input", (event) => {
+            state.mobile = event.target.value;
+            validate();
+            render();
+        });         
+        bdate.addEventListener("input", (event) => {
+            state.bdate = event.target.value;
+            validate();
+            render();
+        });
+        password.addEventListener("input", (event) => {
+            state.password = event.target.value;
+            validate();
+            render();
+        });
+        text.addEventListener("input", (event) => {
+            state.text = event.target.value;
+            validate();
+            render();
+        });
+</script>
+    </body>
+
+
+</html>
