@@ -10,11 +10,7 @@ const PORT = process.env.PORT || 3000;
 app.use(logger('dev'));
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
-
-// Serve static files from the public folder
 app.use(express.static(path.join(__dirname, 'public')));
-
-// Routes
 
 // Home route
 app.get('/', (req, res) => {
@@ -26,7 +22,6 @@ app.get('/', (req, res) => {
 // Health check route
 app.get('/api/health', (req, res) => {
     console.log('Health check endpoint hit');
-    console.log(`Host: ${req.host} Port: ${req.hostname}`);
 
     res.json({
         status: 'OK',
@@ -50,17 +45,15 @@ app.use((err, req, res, next) => {
     });
 });
 
-// Start server when running directly
+// Start server
 if (require.main === module) {
     app.listen(PORT, () => {
         console.log(`Server is running on http://localhost:${PORT}`);
-        console.log('Type Ctrl+C to shut down the web server');
     });
 }
 
-// Export app for automated testing
+// Export app for testing
 module.exports = app;
-
 const test = require('node:test');
 const assert = require('node:assert');
 const request = require('supertest');
@@ -71,10 +64,7 @@ test('Home page returns welcome message', async () => {
     const response = await request(app).get('/');
 
     assert.strictEqual(response.status, 200);
-    assert.strictEqual(
-        response.body.message,
-        'Welcome to Express Server'
-    );
+    assert.strictEqual(response.body.message, 'Welcome to Express Server');
 });
 
 test('Health check returns OK', async () => {
@@ -91,4 +81,3 @@ test('Unknown route returns 404', async () => {
     assert.strictEqual(response.status, 404);
     assert.strictEqual(response.body.error, 'Not Found');
 });
-
