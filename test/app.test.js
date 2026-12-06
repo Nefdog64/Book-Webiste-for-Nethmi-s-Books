@@ -5,13 +5,15 @@ const request = require('supertest');
 
 const app = require('../server');
 
-test('Home page returns welcome message', async () => {
+// Test 1: Home page
+test('Home page returns successfully', async () => {
     const response = await request(app).get('/');
 
     assert.strictEqual(response.status, 200);
-    assert.strictEqual(response.body.message, 'Welcome to Express Server');
+    assert.match(response.headers['content-type'], /text\/html/);
 });
 
+// Test 2: Health check
 test('Health check returns OK', async () => {
     const response = await request(app).get('/api/health');
 
@@ -20,6 +22,7 @@ test('Health check returns OK', async () => {
     assert.ok(response.body.timestamp);
 });
 
+// Test 3: Unknown route
 test('Unknown route returns 404', async () => {
     const response = await request(app).get('/unknown');
 
